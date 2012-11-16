@@ -3,7 +3,7 @@ Compiling GTest is a pain. These instructions explain how to compile it using Xc
 ### Compiling GTest
 1. First download [GTest-1.6.0](http://code.google.com/p/googletest/downloads/detail?name=gtest-1.6.0.zip&can=2&q=)
 1. Unzip the archive to $GTEST_HOME
-** A good example of $GTEST_HOME is /Users/username/Programming/Libraries/gtest-1.6.0-src
+ * A good example of $GTEST_HOME is /Users/username/Programming/Libraries/gtest-1.6.0-src
 1. Open $GTEST_HOME/xcode/gtest.xcodeproj
 1. Make sure you have the 10.8 Base SDK selected
 1. Make sure you have the Apple LLVM compiler 4.1 selected
@@ -13,4 +13,4 @@ Compiling GTest is a pain. These instructions explain how to compile it using Xc
 1. Open a Finder window
 1. cd to ~/Library/Developer/Xcode/DerivedData/gtest-*/Build/Products/Release
 1. Copy the framework and static libs to $INSTALL_HOME
-** A good example of $GTEST_HOME is /Users/username/Programming/Libraries/gtest-1.6.0
+ * A good example of $GTEST_HOME is /Users/username/Programming/Libraries/gtest-1.6.0
