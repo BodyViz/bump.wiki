@@ -6,7 +6,7 @@ Here is where you'll find all sorts of useful information about Bump such as com
 
 ### Compiling on Mac OS X
 * [[Compiling Boost|Compiling Boost on Mac OS X]]
-* [[Compiling GTest|Compiling GTest on Mac OS X]]
+* [[Compiling GTest (optional)|Compiling GTest on Mac OS X]]
 * [[Compiling Bump|Compiling Bump on Mac OS X]]
 
 ### Compiling on Windows
