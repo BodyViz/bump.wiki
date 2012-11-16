@@ -3,7 +3,7 @@ Compiling Boost is fairly automated. The only prerequisite is that you have g++ 
 ### Compiling Bjam
 1. First download [Boost-1.52.0](http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.bz2/download)
 1. Unzip the archive to $BOOST_HOME
-** A good example of $BOOST_HOME is /Users/username/Programming/Libraries/boost-1.52.0-src
+ * A good example of $BOOST_HOME is /Users/username/Programming/Libraries/boost-1.52.0-src
 1. Open up a terminal
 1. cd to $BOOST_HOME
 1. Run ./bootstrap.sh
@@ -12,12 +12,12 @@ Compiling Boost is fairly automated. The only prerequisite is that you have g++ 
 1. Open up a terminal
 1. cd to $BOOST_HOME
 1. Run "./b2 --stagedir=$INSTALL_HOME variant=release link=static threading=multi runtime-link=shared -j 8"
-** A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0
+ * A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0
 
 ### Compiling Shared Boost (*.dylibs)
 1. Open up a terminal
 1. cd to $BOOST_HOME
 1. Run "./b2 --stagedir=$INSTALL_HOME variant=release link=shared threading=multi runtime-link=shared -j 8"
-** A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0
+ * A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0
 
 If you working on development of Bump with Xcode 4, you want to build Boost as a static set of libs. Otherwise you are going to have issues with the DYLD_LIBRARY_PATH when trying to run the examples and tests inside of Bump. If you are using Bump for development on another project, then the choice is yours.
