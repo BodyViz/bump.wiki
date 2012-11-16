@@ -5,7 +5,7 @@ Here is where you'll find all sorts of useful information about Bump such as com
 ## Compiling Bump and Dependencies
 
 ### Compiling on Mac OS X
-* [Compiling Boost](Compiling Boost on Mac OS X)
+* [[Compiling Boost|Compiling Boost on Mac OS X]]
 * [Compiling Bump](Compiling Bump on Mac OS X)
 
 ### Compiling on Windows
