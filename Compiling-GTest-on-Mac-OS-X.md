@@ -16,10 +16,4 @@ Compiling GTest is a pain. These instructions explain how to compile it using Xc
 ** A good example of $GTEST_HOME is /Users/username/Programming/Libraries/gtest-1.6.0
 1. Repeat this process if you want debug libs also (not necessary)
 
-### Compiling Static Boost (*.a)
-1. Open up a terminal
-1. cd to $BOOST_HOME
-1. Run "./b2 --stagedir=$INSTALL_HOME variant=release link=static threading=multi runtime-link=shared -j 8"
-** A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0
-
 NOTE: this is only necessary if you are working on the development of Bump. If you are just compiling Bump, GTest is completely optional as it is only used for the Bump test suite.
