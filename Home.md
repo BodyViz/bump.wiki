@@ -10,9 +10,9 @@ Here is where you'll find all sorts of useful information about Bump such as com
 * [[Compiling Bump|Compiling Bump on Mac OS X]]
 
 ### Compiling on Windows
-* Compiling Boost
-* Compiling Bump
+* Compiling Boost - TODO
+* Compiling Bump - TODO
 
 ### Compiling on Linux
-* Compiling Boost
-* Compiling Bump
+* Compiling Boost - TODO
+* Compiling Bump - TODO
