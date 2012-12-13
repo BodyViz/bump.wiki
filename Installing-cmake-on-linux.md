@@ -6,6 +6,7 @@ If you don't have CMake 2.8+ installed on your system, you're going to need to c
  * A good example of $CMAKE_HOME is: /home/username/Programming/Tools/Cmake-2.8.10
 1. Open up a terminal
 1. cd into $CMAKE_HOME
+1. ../bootstrap --qt-gui --qt-qmake=~/Programming/Libraries/qt-4.8.3/bin/qmake --prefix=~/Programming/Tools/cmake-2.8.10.2 --parallel=8
 1. Type "./bootstrap"
 1. Type "make -j 8"
 1. Type "make install"
