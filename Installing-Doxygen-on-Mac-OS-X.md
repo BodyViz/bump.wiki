@@ -1,0 +1,1 @@
+Installing Doxygen on Mac OS X is super easy. You just need to download the dmg [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install it!
