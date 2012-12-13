@@ -13,21 +13,21 @@ This library is compiled using CMake. If you don't have CMake installed, you can
  * Set the Boost_INCLUDE_DIR
  * Set the Boost_LIBRARY_DIRS
  * Set the all the library paths as they're all required
-1. Under Bump for Shared (*.dylibs)
+1. Under Bump - **For Shared (*.dylibs)**
  * Bump_BUILD_DOCUMENTATION - Optional (Check only if you want to build the docs)
  * Bump_BUILD_EXAMPLES - Checked
  * Bump_BUILD_TESTS - Optional (Check only if you want to build the unittests)
  * Bump_COMPILE_FRAMEWORKS - Unchecked
  * Bump_DYNAMIC_LINKING - Checked
  * Bump_INSTALL_NAME_DIR - Leave the default
-1. Under Bump for Shared (*.framework)
+1. Under Bump - **For Shared (*.framework)**
  * Bump_BUILD_DOCUMENTATION - Optional (Check only if you want to build the docs)
  * Bump_BUILD_EXAMPLES - Checked
  * Bump_BUILD_TESTS - Optional (Check only if you want to build the unittests)
  * Bump_COMPILE_FRAMEWORKS - Checked
  * Bump_DYNAMIC_LINKING - Checked
  * Bump_INSTALL_NAME_DIR - Leave the default
-1. Under Bump for Static (*.a)
+1. Under Bump - **For Static (*.a)**
  * Bump_BUILD_DOCUMENTATION - Optional (Check only if you want to build the docs)
  * Bump_BUILD_EXAMPLES - Checked
  * Bump_BUILD_TESTS - Optional (Check only if you want to build the unittests)
