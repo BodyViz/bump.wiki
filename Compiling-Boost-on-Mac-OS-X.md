@@ -1,4 +1,4 @@
-Compiling Boost is fairly automated. The only prerequisite is that you have g++ or Xcode installed.
+Compiling Boost is fairly automated. The only prerequisite is that you have gcc or Xcode installed.
 
 ### Compiling Bjam
 1. First download [Boost-1.52.0](http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.bz2/download)
