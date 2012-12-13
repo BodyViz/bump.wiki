@@ -12,9 +12,15 @@ Here is where you'll find all sorts of useful information about Bump such as com
 * [[Compiling Bump|Compiling Bump on Mac OS X]]
 
 ### Compiling on Windows
-* Compiling Boost - TODO
-* Compiling Bump - TODO
+* [[Installing CMake|Installing CMake on Windows]] (required)
+* [[Installing Doxygen|Installing Doxygen on Windows]] (optional)
+* [[Compiling Boost|Compiling Boost on Windows]] (required)
+* [[Compiling GTest |Compiling GTest on Windows]] (optional)
+* [[Compiling Bump|Compiling Bump on Windows]]
 
 ### Compiling on Linux
-* Compiling Boost - TODO
-* Compiling Bump - TODO
+* [[Installing CMake|Installing CMake on Linux]] (required)
+* [[Installing Doxygen|Installing Doxygen on Linux]] (optional)
+* [[Compiling Boost|Compiling Boost on Linux]] (required)
+* [[Compiling GTest |Compiling GTest on Linux]] (optional)
+* [[Compiling Bump|Compiling Bump on Linux]]
