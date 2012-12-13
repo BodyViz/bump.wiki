@@ -2,7 +2,7 @@ Compiling Bump on Mac OS X is really pretty straight forward with CMake. These s
 
 ### Compiling Bump
 1. First fork it on github or download the latest release to what we'll refer to as $BUMP_HOME
- * A good example of $BUMP_HOME is /Users/username/Programming/Libraries/bump-src
+ * A good example of $BUMP_HOME is /Users/username/Programming/Libraries/bump-1.0.0-src
 1. Launch the CMake-Gui
 1. Set the "Where is the source code:" to $BUMP_HOME
 1. Set the "Where to build the binaries:" to $BUMP_HOME/build.macosx
@@ -36,7 +36,7 @@ Compiling Bump on Mac OS X is really pretty straight forward with CMake. These s
  * Bump_INSTALL_NAME_DIR - Leave the default
 1. Under CMAKE
  * CMAKE_BUILD_TYPE - Debug;Release
- * CMAKE_INSTALL_PREFIX - $INSTALL_HOME (/Users/username/Programming/Libraries/bump)
+ * CMAKE_INSTALL_PREFIX - $INSTALL_HOME (/Users/username/Programming/Libraries/bump-1.0.0)
 1. Under GTest
  * Set the GTEST_INCLUDE_DIR - $GTEST_HOME/include
  * Set the GTEST_LIBRARY - $GTEST_HOME/lib/libgtest.a
