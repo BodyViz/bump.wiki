@@ -6,14 +6,14 @@ Compiling GTest on linux isn't bad. You want to use CMake to make it the easiest
  * A good example of $GTEST_HOME is /home/username/Programming/Libraries/gtest-1.6.0-src
 1. Launch CMake (cmake-gui)
 1. Set the "Where is the source code:" to $GTEST_HOME
-1. Set the "Where to build the binaries:" to $GTEST_HOME/build.linux64-release
+1. Set the "Where to build the binaries:" to $GTEST_HOME/build.linux64
 1. Hit the Configure button
 1. Select "Unix Makefiles" and native default compilers
 1. Check both the Grouped and Advanced options
 1. Under Ungrouped Entries:
  * BUILD_SHARED_LIBS - Unchecked
 1. Under CMake:
- * CMAKE_CONFIGURATION_TYPES - Release
+ * CMAKE_CONFIGURATION_TYPES - Debug
 1. Under gtest:
  * gtest_build_samples - Unchecked
  * gtest_build_tests - Unchecked
@@ -21,28 +21,23 @@ Compiling GTest on linux isn't bad. You want to use CMake to make it the easiest
  * gtest_force_shared_crt - Checked
 1. Hit the Configure button again (keep hitting under all red goes away)
 1. Hit the Generate button
-1. Go to the directory $GTEST_HOME
+1. Go to the directory $GTEST_HOME/build.linux64
+1. Type "make -j 8"
+1. Rename libgtest.a to libgtestd.a
+1. Rename libgtest_main.a to libgtest_maind.a
 1. Type "cp -R build.linux64-release build.linux64-debug"
+1. Create the $INSTALL_HOME/lib directory
+ * A good example of $INSTALL_HOME is /home/username/Programming/Libraries/gtest-1.6.0
+1. Copy libgtestd.a and libgtest_maind.a to $INSTALL_HOME/lib
 1. Launch CMake (cmake-gui)
-1. Set the "Where is the source code:" to $GTEST_HOME
-1. Set the "Where to build the binaries:" to $GTEST_HOME/build.linux64-debug
 1. Under CMake:
- * CMAKE_CONFIGURATION_TYPES - Debug
+ * CMAKE_CONFIGURATION_TYPES - Release
 1. Hit the Configure button again (keep hitting under all red goes away)
 1. Hit the Generate button
-1. Go to the directory $GTEST_HOME/build.linux64-debug
+1. Go to the directory $GTEST_HOME/build.linux64
 1. Type "make -j 8"
-1. Go to the $GTEST_HOME/$GTEST_HOME/build.linux64-debug/Debug folder
- * Delete everything except the *.a files
- * Add a "d" to the end of all the files
- * Create the $INSTALL_HOME\lib directory
- * Copy all the $GTEST_HOME/build.linux64/Debug/*.a files to $INSTALL_HOME/lib
-1. Go to the directory $GTEST_HOME/build.linux64-release
-1. Type "make -j 8"
-1. Go to the $GTEST_HOME/$GTEST_HOME/build.linux64-release/Release folder
- * Delete everything except the *.a files
- * Copy all the $GTEST_HOME/build.linux64/Release/*.a files to $INSTALL_HOME/lib
-1. Copy the $GTEST_HOME\include folder to $INSTALL_HOME\include
+1. Copy libgtest.a and libgtest_main.a to $INSTALL_HOME/lib
+1. Copy the $GTEST_HOME/include folder to $INSTALL_HOME/include
 
 ### Compiling GTest as Shared (*.libs and *.dlls)
 1. First download [GTest-1.6.0](http://code.google.com/p/googletest/downloads/detail?name=gtest-1.6.0.zip&can=2&q=)
