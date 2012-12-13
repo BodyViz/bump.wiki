@@ -57,7 +57,7 @@ Compiling GTest in Visual Studio isn't too bad. You want to use CMake to make it
  * gtest_build_samples - Unchecked
  * gtest_build_tests - Unchecked
  * gtest_disable_pthreads - Unchecked
- * gtest_force_shared_crt - **Checked**
+ * gtest_force_shared_crt - Checked
 1. Hit the Configure button again (keep hitting under all red goes away)
 1. Hit the Generate button
 1. Go the the directory $GTEST_HOME\build.win32
