@@ -1,5 +1,3 @@
-This library is compiled using CMake. If you don't have CMake installed, you can download it and install it from here: [CMake](http://cmake.org/cmake/resources/software.html)
-
 ### Compiling Bump
 1. First fork it on github or download the latest release to what we'll refer to as $BUMP_HOME
  * A good example of $BUMP_HOME is /Users/username/Programming/Libraries/bump-src
