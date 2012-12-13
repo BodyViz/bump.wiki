@@ -1,6 +1,6 @@
 Compiling GTest in Visual Studio isn't too bad. You want to use CMake to make it the easiest. Compiling GTest is only necessary if you are working on the development of Bump. If you are just compiling Bump, GTest is completely optional as it is only used for the Bump test suite.
 
-### Compiling GTest as Static (*.libs) - **PREFERRED METHOD**
+### Compiling GTest as Static (*.libs) - Preferred method
 1. First download [GTest-1.6.0](http://code.google.com/p/googletest/downloads/detail?name=gtest-1.6.0.zip&can=2&q=)
 1. Unzip the archive to $GTEST_HOME
  * A good example of $GTEST_HOME is C:\libraries\gtest-1.6.0-src
