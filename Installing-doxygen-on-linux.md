@@ -6,4 +6,7 @@ Installing Doxygen on Linux is not bad. You need to compile it from source if yo
  * A good example of $DOXYGEN_HOME is: /home/username/Programming/Tools/doxygen-1.8.2-src
 1. Open up a terminal
 1. cd into $DOXYGEN_HOME
-1. 
+1. Type "./configure --prefix $INSTALL_HOME"
+ * A good example of $INSTALL_HOME is /home/username/Programming/Tools/doxygen-1.8.2
+1. make
+1. make install
