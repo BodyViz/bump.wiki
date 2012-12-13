@@ -76,4 +76,4 @@ Compiling GTest in Visual Studio isn't too bad. You want to use CMake to make it
  * Copy all the $GTEST_HOME\build.win32\Debug\*.lib files to $INSTALL_HOME\lib
 1. Copy the $GTEST_HOME\include folder to $INSTALL_HOME\include
 
-It doesn't matter whether you use static or shared GTest libraries for working on Bump. Totally your preference. I personally prefer to use static libraries to avoid having to set the $PATH environment variable.
+It doesn't matter whether you use static or shared GTest libraries for working on Bump. Totally your preference. I personally prefer to use static libraries to avoid having to set the $PATH environment variable. Plus it's just easier....less files to deal with.
