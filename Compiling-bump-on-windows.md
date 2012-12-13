@@ -10,9 +10,9 @@ Compiling Bump on Windows is really pretty straight forward with CMake. These st
 1. Select "Visual Studio 2008 9" and native default compilers
 1. Check both the Grouped and Advanced options
 1. Under Boost
- * Set the Boost_INCLUDE_DIR
- * Set the Boost_LIBRARY_DIRS
- * Set the all the library paths as they're all required
+ * Set the Boost_DIR - $BOOST_HOME
+ * Set the Boost_INCLUDE_DIR - $BOOST_HOME\include
+ * All the other paths should be dynamically generated when you hit the "Configure" button
 1. Under Bump - **For Shared (*.libs and *.dlls)**
  * Bump_BUILD_DOCUMENTATION - Optional (Check only if you want to build the docs)
  * Bump_BUILD_EXAMPLES - Checked
