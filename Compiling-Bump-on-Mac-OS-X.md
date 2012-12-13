@@ -48,5 +48,5 @@ This library is compiled using CMake. If you don't have CMake installed, you can
 1. Open up the Bump.xcodeproj with Xcode
 1. If you want to build the documentation, select the "Documentation - Bump" dropdown target at the top left
  * Go ahead and build (runs Doxygen on the doxyfile that is generated for Bump)
-1. Switch the build to "install" with the dropdown at the top left
+1. Switch the build to "install" with the dropdown target at the top left
 1. Build (which will compile all libs, tests and examples and install)
