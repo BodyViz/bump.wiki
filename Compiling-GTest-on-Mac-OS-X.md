@@ -1,6 +1,6 @@
 Compiling GTest is a pain. These instructions explain how to compile it using Xcode. This is only necessary if you are working on the development of Bump. If you are just compiling Bump, GTest is completely optional as it is only used for the Bump test suite.
 
-### Compiling GTest
+### Compiling GTest as Static (*.a's)
 1. First download [GTest-1.6.0](http://code.google.com/p/googletest/downloads/detail?name=gtest-1.6.0.zip&can=2&q=)
 1. Unzip the archive to $GTEST_HOME
  * A good example of $GTEST_HOME is /Users/username/Programming/Libraries/gtest-1.6.0-src
