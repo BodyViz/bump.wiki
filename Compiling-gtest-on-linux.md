@@ -25,7 +25,6 @@ Compiling GTest on linux isn't bad. You want to use CMake to make it the easiest
 1. Type "make -j 8"
 1. Rename libgtest.a to libgtestd.a
 1. Rename libgtest_main.a to libgtest_maind.a
-1. Type "cp -R build.linux64-release build.linux64-debug"
 1. Create the $INSTALL_HOME/lib directory
  * A good example of $INSTALL_HOME is /home/username/Programming/Libraries/gtest-1.6.0
 1. Copy libgtestd.a and libgtest_maind.a to $INSTALL_HOME/lib
