@@ -35,7 +35,8 @@ Compiling Bump on Mac OS X is really pretty straight forward with CMake. These s
  * Bump_DYNAMIC_LINKING - Unchecked
  * Bump_INSTALL_NAME_DIR - Leave the default
 1. Under CMAKE
- * CMAKE_BUILD_TYPE - Debug;Release
+ * CMAKE_BUILD_TYPE - Debug;Release (If you are building a .framework, you can only build one at a time)
+ * CMAKE_CONFIGURATION_TYPES - Debug;Release (If you are building a .framework, you can only build one at a time)
  * CMAKE_INSTALL_PREFIX - $INSTALL_HOME (/Users/username/Programming/Libraries/bump-1.0.0)
 1. Under GTest
  * Set the GTEST_INCLUDE_DIR - $GTEST_HOME/include
