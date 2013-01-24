@@ -1,1 +1,1 @@
-Installing CMake on Mac OS X is super easy. You just need to download the dmg [CMake](http://cmake.org/cmake/resources/software.html) and install it! It is important to note that you **MUST** do this to build Bump.
+Installing CMake on Mac OS X is super easy. You just need to download the dmg [CMake](http://cmake.org/cmake/resources/software.html) and install it!
