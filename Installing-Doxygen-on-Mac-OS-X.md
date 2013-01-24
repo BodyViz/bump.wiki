@@ -1,1 +1,0 @@
-Installing Doxygen on Mac OS X is super easy. You just need to download the dmg [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install it! It is important to note that you only need to install Doxygen if you want to build the documentation for the library you are compiling.
