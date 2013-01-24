@@ -1,4 +1,4 @@
-Installing Doxygen on Linux is not bad. You need to compile it from source if you want the latest version. Just follow these steps to get it installed properly. It is important to note that you only need to install Doxygen if you want to build the documentation for Bump. If you don't, then you can skip this step entirely. 
+Installing Doxygen on Linux is not bad. You need to compile it from source if you want the latest version. Just follow these steps to get it installed properly. It is important to note that you only need to install Doxygen if you want to build the documentation for the library you are compiling.
 
 ### Compiling and installing Doxygen
 1. First download the [Doxygen source distribution](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc)
