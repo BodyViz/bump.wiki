@@ -4,7 +4,7 @@ Installing Doxygen is really straight forward. It is important to note that you 
 Download the dmg [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install it!
 
 ### Windows
-TODO
+Download the exe [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install it!
 
 ### Linux
 TODO
