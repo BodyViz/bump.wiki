@@ -1,12 +1,12 @@
 Installing Doxygen is really straight forward. It is important to note that you don't need to install Doxygen unless you want to generate documentation for the libraries you're compiling. If this is what you want to do, then the following is a list of sets to get up and running on your operating system of choice:
 
-### Mac OS X
+## Mac OS X
 Download the dmg [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install it!
 
-### Windows
+## Windows
 Download the exe [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install it!
 
-### Linux
+## Linux
 Installing Doxygen on Linux is not bad. You need to compile it from source if you want the latest version. Just follow these steps to get it installed properly:
 
 1. First download the [Doxygen source distribution](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc)
