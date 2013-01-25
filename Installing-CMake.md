@@ -1,12 +1,12 @@
 Installing CMake is pretty straight forward. The following are the instructions for each operating system.
 
-### Mac OS X
+## Mac OS X
 Download the dmg [CMake](http://cmake.org/cmake/resources/software.html) and install it!
 
-### Windows
+## Windows
 Download the exe [CMake](http://cmake.org/cmake/resources/software.html) and install it!
 
-### Linux
+## Linux
 If you don't have CMake 2.8+ installed on your system, you're going to need to compile CMake from source. Don't by worried though, it's easy...just follow the given steps:
 
 1. Download the unix/linux source for [CMake](http://www.cmake.org/cmake/resources/software.html).
