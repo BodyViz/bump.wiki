@@ -12,6 +12,9 @@ Here is where you'll find all sorts of useful information about Bump such as com
 * [[Compiling Boost|Compiling Boost]] - **REQUIRED**
 * [[Compiling GTest|Compiling GTest]] - OPTIONAL
 
+### Bump
+* [[Compiling Bump|Compiling Bump]]
+
 ### Compiling on Mac OS X
 * [[Compiling Boost|Compiling Boost on Mac OS X]] (required)
 * [[Compiling GTest |Compiling GTest on Mac OS X]] (optional)
