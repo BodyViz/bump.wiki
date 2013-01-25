@@ -1,6 +1,4 @@
-Welcome to the Bump wiki!
-
-Here is where you'll find all sorts of useful information about Bump such as compiling tips, tutorials and maybe even some sample code. If anything is out-of-date or just wrong, please feel free to update it with the proper settings, values or documentation.
+Welcome to the Bump wiki! Here is where you'll find all sorts of useful information about Bump such as compiling tips, tutorials and maybe even some sample code. If anything is out-of-date or just wrong, please feel free to update it with the proper settings, values or documentation.
 
 ## Compiling Bump
 
