@@ -10,6 +10,7 @@ Here is where you'll find all sorts of useful information about Bump such as com
 
 ### Dependencies
 * [[Compiling Boost|Compiling Boost]] - **REQUIRED**
+* [[Compiling GTest|Compiling GTest]] - OPTIONAL
 
 ### Compiling on Mac OS X
 * [[Compiling Boost|Compiling Boost on Mac OS X]] (required)
