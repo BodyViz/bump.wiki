@@ -35,7 +35,7 @@ Compiling GTest on OS X is a huge pain. These instructions explain how to compil
 As you can see, this methods uses the static gtest libs and not the framework. If you want to use the framework, then you'll have to figure it out on your own :-(
 
 ## Windows
-Compiling GTest in Visual Studio isn't too bad. You want to use CMake to make it the easiest.
+Compiling GTest in Visual Studio isn't too bad. You want to use CMake to make it the easiest. The hardest decision is really whether to build static or shared libs.
 
 ### Compiling GTest as Static (*.libs) - Preferred Method
 1. First download [GTest-1.6.0](http://code.google.com/p/googletest/downloads/detail?name=gtest-1.6.0.zip&can=2&q=)
