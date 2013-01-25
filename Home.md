@@ -5,8 +5,11 @@ Here is where you'll find all sorts of useful information about Bump such as com
 ## Compiling Bump and Dependencies
 
 ### Applications
-* [[Installing CMake|Installing CMake]] (required)
-* [[Installing Doxygen|Installing Doxygen]] (optional)
+* [[Installing CMake|Installing CMake]] - **REQUIRED**
+* [[Installing Doxygen|Installing Doxygen]] - OPTIONAL
+
+### Dependencies
+* [[Compiling Boost|Compiling Boost]] - **REQUIRED**
 
 ### Compiling on Mac OS X
 * [[Compiling Boost|Compiling Boost on Mac OS X]] (required)
