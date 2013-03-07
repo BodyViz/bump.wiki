@@ -63,14 +63,14 @@ using darwin : 4.2.1~iphonesim
 1. cd to $BOOST_HOME
 1. Run "./b2 --prefix=$INSTALL_HOME variant=release link=static threading=multi runtime-link=shared --toolset=darwin architecture=arm target-os=iphone macosx-version=iphone-6.1 -j 8 install"
  * A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0-device
- * This will build the **device version** since it uses the **arm architecture**
+ * This will build the **device version** since it uses the **arm architecture** and **iphone version**
 
 ### Compiling Static Boost (*.a's) - **Simulator**
 1. Open up a terminal
 1. cd to $BOOST_HOME
-1. Run "./b2 --prefix=$INSTALL_HOME variant=release link=static threading=multi runtime-link=shared --toolset=darwin architecture=x86 target-os=iphone macosx-version=iphone-6.1 -j 8 install"
+1. Run "./b2 --prefix=$INSTALL_HOME variant=release link=static threading=multi runtime-link=shared --toolset=darwin architecture=x86 target-os=iphone macosx-version=iphonesim-6.1 -j 8 install"
  * A good example of $INSTALL_HOME is /Users/username/Programming/Libraries/boost-1.52.0-simulator
- * This will build the **simulator version** since it uses the **x86 architecture**
+ * This will build the **simulator version** since it uses the **x86 architecture** and **iphonesim version**
 
 ### Tweaks to the Xcode project
 Unfortunately, there are still a couple steps to getting boost working on the device. The first is that you need to specify which C++ Standard Library to use, otherwise you get funky linker errors.
