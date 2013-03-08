@@ -122,7 +122,7 @@ CMAKE
     - CMAKE_CONFIGURATION_TYPES - Release
     - CMAKE_CXX_FLAGS - "-fvisibility=hidden -fvisibility-inlines-hidden"
     - CMAKE_INSTALL_PREFIX - $INSTALL_HOME (/Users/username/Programming/Libraries/bump-1.1.5-simulator)
-    - CMAKE_OSX_ARCHITECTURES - armv7
+    - CMAKE_OSX_ARCHITECTURES - i386
     - CMAKE_OSX_SYSROOT - /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator6.1.sdk
 GTest
     - Just leave all the defaults because we're not building the tests
