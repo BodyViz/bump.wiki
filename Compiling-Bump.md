@@ -101,6 +101,11 @@ GTest
 1. Set **C++ Language Dialect** to "GNU++11 [-std=gnu++11]"
 1. Set **C++ Standard Library** to "libc++ (LLVM C++ standard library with C++11 support)"
 1. Make sure the **Other C++ Flags** is set to what you expect
+1. Select the install target
+1. Set **Architectures** to "Standard architectures (armv7, armv7s)"
+1. Set **Base SDK** to "Latest iOS (iOS 7.0)"
+1. Set **Build Active Architecture Only** to "No"
+1. Set **Valid Architectures** to "armv7 armv7s"
 1. Switch the build to "install" with the dropdown target at the top left
 1. Build (which will compile the lib and install the headers)
  * NOTE: You may have to copy the lib folder...this is probably a bug that needs to be fixed in the build system.
