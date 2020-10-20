@@ -4,12 +4,12 @@ Compiling Boost is fairly automated on all platforms. Just pick your operating s
 The only prerequisite is that you have gcc or Xcode installed.
 
 ### Compiling Bjam
-1. First download [Boost-1.52.0](http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.bz2/download)
+1. First download [Boost-1.74.0](https://www.boost.org/users/download/)
 1. Unzip the archive to $BOOST_HOME
  * A good example of $BOOST_HOME is /Users/username/Programming/Libraries/boost-1.52.0-src
 1. Open up a terminal
 1. cd to $BOOST_HOME
-1. Run ./bootstrap.sh
+1. Run ./bootstrap.sh (You may want to run bootstrap with `--help` the first time to see options like `--prefix`)
 
 ### Compiling Static Boost (*.a's) - Preferred Method
 1. Open up a terminal
